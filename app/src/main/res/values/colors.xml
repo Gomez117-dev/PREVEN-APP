@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Preven-App Brand Colors -->
+    <color name="primary">#4F6BF5</color>
+    <color name="primary_dark">#3B4CB8</color>
+    <color name="primary_purple">#4C3B78</color>
+    <color name="accent">#3F51B5</color>
+
+    <!-- UI Backgrounds and Surface -->
+    <color name="background_light">#F5F6FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="input_background">#F8F9FC</color>
+    <color name="input_border">#D1D5DB</color>
+    <color name="card_stroke">#E5E7EB</color>
+    <color name="gray_light">#F3F4F6</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#1E1B4B</color>
+    <color name="text_secondary">#4B5563</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="text_link">#4F6BF5</color>
+
+    <!-- Emergency & Alert Colors -->
+    <color name="emergency_red">#DC2626</color>
+    <color name="emergency_red_dark">#991B1B</color>
+    <color name="emergency_bg">#FEE2E2</color>
+
+    <!-- Feedback & States -->
+    <color name="error_bg">#FFD6D6</color>
+    <color name="error_text">#B91C1C</color>
+    <color name="error_icon">#EF4444</color>
+    <color name="success_bg">#CEF0FF</color>
+    <color name="success_text">#0369A1</color>
+    <color name="success_icon">#10B981</color>
+
+    <!-- Chip & Badge Colors -->
+    <color name="chip_selected_bg">#4F6BF5</color>
+    <color name="chip_selected_text">#FFFFFF</color>
+    <color name="chip_unselected_bg">#EEF2FF</color>
+    <color name="chip_unselected_text">#4C3B78</color>
+</resources>

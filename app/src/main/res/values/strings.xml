@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- General App -->
+    <string name="app_name">PREVEN-APP</string>
+    <string name="app_slogan">\"La información es poder, protege tu cuerpo\"</string>
+
+    <!-- Navigation / General Actions -->
+    <string name="btn_confirm">Confirmar</string>
+    <string name="btn_start">Empezar ahora</string>
+    <string name="btn_back_to_start">Volver al inicio</string>
+    <string name="icon_description">Ícono descriptivo</string>
+    <string name="close_description">Cerrar</string>
+
+    <!-- Pantalla 1: Bienvenida -->
+    <string name="welcome_title">PREVEN-APP</string>
+    <string name="welcome_logo_desc">Logotipo principal de Preven-App</string>
+
+    <!-- Pantalla 2: Inicio de Sesión -->
+    <string name="login_title">Iniciar sesión</string>
+    <string name="login_subtitle">Ingresa tus credenciales para acceder a tu perfil</string>
+    <string name="label_email_or_user">Correo electrónico o usuario</string>
+    <string name="hint_email_or_user">ejemplo@correo.com</string>
+    <string name="label_password">Contraseña</string>
+    <string name="hint_password">••••••••</string>
+    <string name="btn_login">Iniciar sesión</string>
+    <string name="link_register">¿No tienes una cuenta? Regístrate aquí</string>
+    <string name="link_forgot_password">¿Olvidaste tu contraseña?</string>
+
+    <!-- Pantalla 3: Registro de Usuario -->
+    <string name="register_title">Formulario de registro</string>
+    <string name="register_required_note">Los campos con * son obligatorios</string>
+    <string name="label_nombres">*Nombres:</string>
+    <string name="hint_nombres">María</string>
+    <string name="label_apellidos">*Apellidos:</string>
+    <string name="hint_apellidos">Gómez</string>
+    <string name="label_correo">*Correo:</string>
+    <string name="hint_correo">maria@gmail.com</string>
+    <string name="label_telefono">Teléfono:</string>
+    <string name="hint_telefono">3001234567</string>
+    <string name="label_rh">*RH:</string>
+    <string name="hint_rh">A+</string>
+    <string name="label_register_password">*Contraseña:</string>
+    <string name="hint_register_password">123456a.1919</string>
+
+    <!-- Estados de Registro (Éxito y Error) -->
+    <string name="error_rh_missing">Para crear la cuenta debes llenar el campo RH</string>
+    <string name="success_account_created">Cuenta creada correctamente</string>
+    <string name="icon_check_desc">Ícono de verificación correcta</string>
+    <string name="icon_error_desc">Ícono de error</string>
+
+    <!-- Pantalla 4: Modo Anónimo -->
+    <string name="anonymous_title">Modo anónimo</string>
+    <string name="anonymous_warning_title">Acceso Limitado</string>
+    <string name="anonymous_explanation">En el modo anónimo podrás explorar funciones limitadas de la aplicación. No se guardarán tus preferencias ni se vincularán datos a un perfil de usuario.</string>
+    <string name="btn_continue_anonymous">Continuar anónimo</string>
+    <string name="btn_create_account">Crear cuenta</string>
+    <string name="anonymous_icon_desc">Ilustración de navegación en modo anónimo</string>
+
+    <!-- Pantalla 5: Recuperación de Contraseña -->
+    <string name="recovery_title">Recupera tu contraseña</string>
+    <string name="recovery_subtitle">Ingresa tu correo registrado para recibir un código de verificación.</string>
+    <string name="label_recovery_email">Correo de recuperación</string>
+    <string name="hint_recovery_email">correo@ejemplo.com</string>
+    <string name="btn_send_code">Enviar código</string>
+    <string name="label_verification_code">Código de verificación</string>
+    <string name="hint_verification_code">123456</string>
+    <string name="btn_resend_code">Volver a enviar</string>
+    <string name="label_new_password">Nueva contraseña</string>
+    <string name="hint_new_password">Ingresa tu nueva contraseña</string>
+    <string name="label_confirm_password">Confirmar nueva contraseña</string>
+    <string name="hint_confirm_password">Reingresa la nueva contraseña</string>
+    <string name="btn_reset_password">Restablecer contraseña</string>
+    <string name="success_password_reset">Su contraseña se ha reestablecido correctamente</string>
+
+    <!-- LOTE 2: Navegación / Inicio -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_emergency">Emergencia</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_chatbot">ChatBot</string>
+    <string name="nav_resources">Recursos</string>
+    <string name="nav_pregnancy">Embarazo</string>
+    <string name="nav_profile">Perfil</string>
+    <string name="section_professionals">PROFESIONALES EN LA ZONA</string>
+    <string name="section_eps">EPS DISPONIBLES</string>
+    <string name="btn_view_all">View all</string>
+    <string name="home_search_placeholder">Buscar servicio, profesional o EPS&#8230;</string>
+
+    <!-- LOTE 2: Emergencia -->
+    <string name="emergency_title">¡ALERTA!</string>
+    <string name="emergency_subtitle">Comunicación directa con EPS o servicio de salud configurado</string>
+    <string name="emergency_btn_action">ACTIVAR ALERTA DE EMERGENCIA</string>
+    <string name="emergency_message_label">Mensaje de alerta personalizado:</string>
+    <string name="emergency_message_default">¡Atención urgente! Necesito asistencia médica inmediata en mi ubicación.</string>
+    <string name="emergency_quick_execution_note">Ejecución rápida en menos de 5 segundos (&lt;5 s)</string>
+    <string name="emergency_policy_notice">Al presionar el botón de alerta, aceptas el envío de tu ubicación actual y datos personales de salud a la EPS o contacto de emergencia configurado, autorizando la llamada prioritaria.</string>
+    <string name="emergency_location_status">Ubicación GPS activa y datos de salud vinculados</string>
+
+    <!-- LOTE 2: Buscar Servicios -->
+    <string name="services_search_title">Buscar servicio</string>
+    <string name="services_search_hint">Buscar por nombre, especialidad o ciudad&#8230;</string>
+    <string name="filter_psychological">Orientación Psicológica</string>
+    <string name="filter_medical">Atención Médica</string>
+    <string name="filter_sex_education">Educación Sexual</string>
+    <string name="filter_workshops">Talleres Presenciales</string>
+    <string name="btn_view_map">Ver mapa</string>
+    <string name="btn_call">Llamar</string>
+    <string name="btn_open_chat">Abrir chat</string>
+    <string name="btn_admin_edit_services">ADMIN: EDITAR SERVICIOS</string>
+
+    <!-- LOTE 2: Recursos y Tips -->
+    <string name="resources_tips_title">Recursos y tips</string>
+    <string name="tip_week_by_week">Embarazo semana a semana</string>
+    <string name="tip_nutrition">Nutrición y dieta</string>
+    <string name="tip_self_care">AUTOCUIDADO DURANTE EL EMBARAZO</string>
+    <string name="tip_exercises">Ejercicios para embarazadas</string>
+    <string name="btn_see_more">Ver más</string>
+    <string name="btn_register_tip">Registrar Tip</string>
+
+    <!-- Categorías -->
+    <string name="category_general">Información General</string>
+    <string name="category_predefined">Predefined</string>
+    <string name="category_medications">Medicamentos</string>
+    <string name="category_insurance">Seguros</string>
+    <string name="category_emergency_contacts">Contactos De Emergencia</string>
+    <string name="btn_save">GUARDAR</string>
+
+    <!-- LOTE 2: Registrar Tip -->
+    <string name="register_tip_title">Registrar Tip</string>
+    <string name="label_tip_title">Título del Tip</string>
+    <string name="hint_tip_title">Ej: Importancia del consumo de ácido fólico</string>
+    <string name="label_tip_description">Descripción</string>
+    <string name="hint_tip_description">Escribe la información detallada del tip&#8230;</string>
+    <string name="label_tip_category">Categoría</string>
+    <string name="label_source_link">Fuente / enlace</string>
+    <string name="hint_source_link">https://ejemplo.org/articulo</string>
+    <string name="btn_attach_file">Adjuntar archivo</string>
+    <string name="btn_publish">publicar</string>
+    <string name="btn_cancel">Cancelar</string>
+
+    <!-- Confirmation Tip Published -->
+    <string name="success_tip_published">Tip publicado correctamente</string>
+    <string name="success_tip_published_subtitle">El contenido fue registrado y estará disponible en el módulo de recursos.</string>
+
+    <!-- LOTE 3: Agenda de Citas -->
+    <string name="appointments_notifications">Notificaciones</string>
+    <string name="label_specialist">Especialista</string>
+    <string name="appointments_available_title">Citas libres a consulta</string>
+    <string name="day_monday">LUNES</string>
+    <string name="day_tuesday">MARTES</string>
+    <string name="day_wednesday">MIERCOLES</string>
+    <string name="day_thursday">JUEVES</string>
+    <string name="day_friday">VIERNES</string>
+    <string name="slot_7am">7:00 am</string>
+    <string name="slot_8am">8:00 am</string>
+    <string name="slot_9am">9:00 am</string>
+    <string name="slot_10am">10:00 am</string>
+    <string name="slot_11am">11:00 am</string>
+    <string name="slot_12pm">12:00 pm</string>
+    <string name="slot_1pm">1:00 pm</string>
+    <string name="slot_3pm">3:00 pm</string>
+    <string name="slot_4pm">4:00 pm</string>
+    <string name="slot_5pm">5:00 pm</string>
+    <string name="appointments_summary_title">Resumen citas Agendadas</string>
+    <string name="appointments_summary_day">Total citas día = 3</string>
+    <string name="appointments_summary_afternoon">Total citas tarde = 2</string>
+    <string name="appointments_summary_weekly">Total citas semanales = 5</string>
+    <string name="btn_search">Search</string>
+    <string name="btn_saved">Saved</string>
+    <string name="btn_filter">Filter</string>
+
+    <!-- LOTE 3: Chats -->
+    <string name="chats_personal_header">Chats personales:</string>
+    <string name="chats_select_type">Seleccionar tipo de chat</string>
+    <string name="chat_type_group">Chats grupales</string>
+    <string name="chat_type_personal">Chats personales</string>
+    <string name="example_contact_1_name">Juan Carlos Rivera</string>
+    <string name="example_contact_1_role">Psicólogo</string>
+    <string name="example_contact_1_status">Disponible</string>
+    <string name="example_contact_2_name">Lorena Diaz</string>
+    <string name="example_contact_2_role">Ginecóloga</string>
+    <string name="example_contact_2_status">No disponible</string>
+    <string name="create_chat_personal_title">Chats Personales</string>
+    <string name="create_chat_personal_subtitle">Crea un chat personal con expertos</string>
+    <string name="label_professional">Profesional</string>
+    <string name="label_profession">Profesión</string>
+    <string name="label_chat_topic">Tema del chat</string>
+    <string name="hint_chat_topic">Describa brevemente el tema</string>
+    <string name="label_allowed_users">Usuarios</string>
+    <string name="hint_allowed_users">Usuarios permitidos al chat</string>
+    <string name="label_availability">Disponibilidad</string>
+    <string name="hint_availability">Horario de atención</string>
+    <string name="btn_create_chat">Crear chat</string>
+    <string name="room_chat_title">Chat</string>
+    <string name="btn_view_meeting_info">Ver información de la reunión</string>
+    <string name="hint_write_message">escribe hola</string>
+
+    <!-- LOTE 3: Gestión de Reuniones -->
+    <string name="meetings_management_title">Gestión de Reuniones</string>
+    <string name="meeting_info_header">Información</string>
+    <string name="label_meeting_title">Título</string>
+    <string name="hint_meeting_title">Ingrese el título de la reunión</string>
+    <string name="label_meeting_topic">¿Cuál es tema a informar?</string>
+    <string name="hint_meeting_topic">Describa brevemente el tema</string>
+    <string name="label_camera_allowed">Los usuarios se pueden unir a la reunión con cámara</string>
+    <string name="option_yes">Sí</string>
+    <string name="option_no">No</string>
+    <string name="btn_back">Volver</string>
+    <string name="btn_go_to_chat">Ir al chat</string>
+    <string name="meeting_create_informative_title">Crea una reunión informativa</string>
+    <string name="meeting_type_virtual">Virtual</string>
+    <string name="meeting_select_type_subtitle">Selecciona el tipo de reunión que deseas crear</string>
+    <string name="meeting_virtual_explanation">Las reuniones virtuales permiten conectar con participantes desde cualquier ubicación</string>
+    <string name="meeting_need_create">¿Necesitas crear una reunión?</string>
+    <string name="menu_main">Menú principal</string>
+    <string name="menu_professionals">Profesionales</string>
+    <string name="menu_reunions">Reuniones</string>
+    <string name="menu_statistics">Estadísticas</string>
+    <string name="menu_settings">Configuración</string>
+
+    <!-- LOTE 4: Login Profesional -->
+    <string name="prof_login_title">Login Profesional</string>
+    <string name="prof_login_subtitle">Ingreso del profesional de salud</string>
+    <string name="label_email_colon">Correo electrónico:</string>
+    <string name="label_password_colon">Contraseña:</string>
+    <string name="label_document_id">ID Número de documento:</string>
+    <string name="label_prof_credential">Credencial profesional:</string>
+    <string name="btn_attach_credential">Adjuntar archivo</string>
+    <string name="btn_prof_login">INICIAR SESIÓN</string>
+    <string name="btn_prof_back">Atras</string>
+    <string name="link_prof_forgot_pass">Recuperar contraseña</string>
+    <string name="warning_failed_attempts">3 intentos fallidos → BLOQUEO TEMPORAL</string>
+    <string name="warning_admin_notified">Notificación enviada a Administrador</string>
+
+    <!-- LOTE 4: Gestión de Profesionales y Ficha del Adolescente -->
+    <string name="prof_management_title">Gestion de profesionales</string>
+    <string name="section_search_criteria">Criterios de búsqueda</string>
+    <string name="label_search_name">Nombre</string>
+    <string name="label_search_specialty">Especialidad</string>
+    <string name="label_account_status">Estado de cuenta</string>
+    <string name="btn_validate_account">Validar cuenta</string>
+    <string name="btn_validate">Validar</string>
+    <string name="action_history">Historial de acciones</string>
+    <string name="tab_patients">Pacientes</string>
+    <string name="tab_professionals">Profesionales</string>
+    <string name="tab_appointments">Citas</string>
+    <string name="adolescent_record_title">Datos del adolecente</string>
+    <string name="label_name_colon">Nombre:</string>
+    <string name="label_age_colon">Edad:</string>
+    <string name="label_sex_colon">Sexo:</string>
+    <string name="label_education_colon">Nivel Educativo:</string>
+    <string name="label_eps_colon">EPS:</string>
+    <string name="label_medical_history">Historial medico:</string>
+    <string name="label_interventions_history">historial de intervenciones</string>
+    <string name="label_risk_level">nivel de riesgo</string>
+    <string name="risk_medium">RIESGO MEDIO</string>
+    <string name="label_evolutions">Evoluciónes</string>
+
+    <!-- LOTE 4: Administración de Usuarios -->
+    <string name="admin_panel_title">PREVEN-APP</string>
+    <string name="admin_role">Administrador</string>
+    <string name="admin_users_list_title">Lista de usuarios</string>
+    <string name="btn_add_new_user">Añadir nuevo usuario ++</string>
+    <string name="col_first_name">Nombre</string>
+    <string name="col_last_name">Apellido</string>
+    <string name="col_email">Correo</string>
+    <string name="col_password">Contraseña</string>
+    <string name="col_actions">Acciones</string>
+    <string name="btn_edit">Editar</string>
+    <string name="btn_update">Actualizar</string>
+    <string name="btn_save_user">Guardar</string>
+
+    <!-- COMPLEMENTARIAS: Opciones de Acceso -->
+    <string name="auth_options_title">Opciones de Acceso</string>
+    <string name="btn_login_account">Iniciar sesión</string>
+    <string name="social_google">Continuar con Google</string>
+    <string name="social_facebook">Continuar con Facebook</string>
+    <string name="social_apple">Continuar con Apple</string>
+    <string name="link_new_user">¿Eres nuevo? Regístrate aquí</string>
+    <string name="btn_continue_anonymous_short">Continuar de forma anónima</string>
+    <string name="or_divider">o accede con</string>
+
+    <!-- COMPLEMENTARIAS: Chatbot -->
+    <string name="chatbot_welcome_title">Hola, Bienvenido a Preven-app</string>
+    <string name="chatbot_subtitle">Asistente médico virtual e información de salud</string>
+    <string name="chip_predefined_1">¿Cómo prevenir infecciones?</string>
+    <string name="chip_predefined_2">Síntomas de alarma</string>
+    <string name="chip_predefined_3">Horarios de atención</string>
+    <string name="chip_predefined_4">Orientación en salud sexual</string>
+    <string name="hint_ask_question">Haz una pregunta</string>
+    <string name="medical_disclaimer_notice">*Esta respuesta es generada con fines informativos. No sustituye la consulta médica profesional.</string>
+    <string name="bot_default_response">Hola. Estoy aquí para resolver tus dudas de salud. ¿En qué puedo orientarte hoy?</string>
+    <string name="btn_send">Enviar</string>
+
+    <!-- COMPLEMENTARIAS: Perfil de Usuario -->
+    <string name="profile_title">Perfil de Usuario</string>
+    <string name="label_emergency_contacts_services">Contactos y servicios de emergencia</string>
+    <string name="hint_emergency_contacts">Ej: Mamá (3001234567), Línea 123</string>
+    <string name="btn_save_profile">Guardar</string>
+    <string name="btn_logout">Cerrar sesión</string>
+
+    <!-- COMPLEMENTARIAS: Menú de Reuniones -->
+    <string name="meetings_menu_title">Gestión de Reuniones</string>
+    <string name="meetings_menu_subtitle">Menú principal de opciones</string>
+    <string name="menu_item_professionals">Profesionales</string>
+    <string name="menu_item_reunions">Reuniones</string>
+    <string name="menu_item_statistics">Estadísticas</string>
+    <string name="menu_item_settings">Configuración</string>
+</resources>
