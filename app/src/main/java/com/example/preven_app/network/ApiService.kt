@@ -1,5 +1,6 @@
 package com.example.preven_app.network
 
+import com.example.preven_app.models.TipPaginatedResponse
 import retrofit2.Response
 import retrofit2.http.*
 
@@ -40,9 +41,9 @@ interface ApiService {
     @GET("api/services")
     suspend fun getServices(@Query("category") category: String? = null): Response<ApiResponse<List<ServiceDto>>>
 
-    // Resources & Tips
-    @GET("api/tips")
-    suspend fun getTips(): Response<ApiResponse<List<TipDto>>>
+    // Resources & Tips (Django Endpoint)
+    @GET("api/tips/")
+    suspend fun getTips(): Response<TipPaginatedResponse>
 
     @POST("api/tips")
     suspend fun createTip(@Body tip: TipDto): Response<ApiResponse<TipDto>>

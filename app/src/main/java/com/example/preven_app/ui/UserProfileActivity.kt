@@ -21,15 +21,7 @@ class UserProfileActivity : AppCompatActivity() {
         setContentView(binding.root)
 
         // Setup Bottom Navigation
-        UiNavigation.setupBottomNav(
-            this,
-            binding.includeBottomNav.root.findViewById(com.example.preven_app.R.id.navInicio),
-            binding.includeBottomNav.root.findViewById(com.example.preven_app.R.id.navEmergencia),
-            binding.includeBottomNav.root.findViewById(com.example.preven_app.R.id.navChat),
-            binding.includeBottomNav.root.findViewById(com.example.preven_app.R.id.navChatbot),
-            binding.includeBottomNav.root.findViewById(com.example.preven_app.R.id.navRecursos),
-            binding.includeBottomNav.root.findViewById(com.example.preven_app.R.id.navPerfil)
-        )
+        UiNavigation.setupBottomNav(this, binding.includeBottomNav.root, UiNavigation.NavTab.PROFILE)
 
         // Populate local user info
         binding.etNombres.setText(SessionManager.getUserName())
@@ -52,7 +44,7 @@ class UserProfileActivity : AppCompatActivity() {
                     }
                 }
             } catch (_: Exception) {
-                // TODO: conectar backend - Fallback
+                // Fallback
             }
         }
 
@@ -80,7 +72,7 @@ class UserProfileActivity : AppCompatActivity() {
                 try {
                     ApiClient.apiService.updateUserProfile(updatedProfile)
                 } catch (_: Exception) {
-                    // TODO: conectar backend - Fallback
+                    // Fallback
                 }
                 Toast.makeText(this@UserProfileActivity, "Perfil actualizado correctamente", Toast.LENGTH_SHORT).show()
             }

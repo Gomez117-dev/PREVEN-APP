@@ -24,16 +24,8 @@ class HomeActivity : AppCompatActivity() {
         binding = ActivityHomeBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        // Setup Bottom Nav Navigation
-        UiNavigation.setupBottomNav(
-            this,
-            binding.bottomNavigationView.findViewById(com.example.preven_app.R.id.navInicio),
-            binding.bottomNavigationView.findViewById(com.example.preven_app.R.id.navEmergencia),
-            binding.bottomNavigationView.findViewById(com.example.preven_app.R.id.navChat),
-            binding.bottomNavigationView.findViewById(com.example.preven_app.R.id.navChatbot),
-            binding.bottomNavigationView.findViewById(com.example.preven_app.R.id.navRecursos),
-            binding.bottomNavigationView.findViewById(com.example.preven_app.R.id.navPerfil)
-        )
+        // Setup Bottom Nav Navigation with active tab highlight
+        UiNavigation.setupBottomNav(this, binding.bottomNavigationView, UiNavigation.NavTab.HOME)
 
         binding.btnEmergencia.setOnClickListener {
             UiNavigation.openEmergency(this)
@@ -92,7 +84,7 @@ class HomeActivity : AppCompatActivity() {
                     }
                 }
             } catch (_: Exception) {
-                // TODO: conectar backend - Fallback on default mock data
+                // Fallback on default mock data
             }
         }
     }

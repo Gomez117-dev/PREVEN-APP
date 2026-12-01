@@ -13,7 +13,8 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:gravity="center_vertical"
-        android:orientation="horizontal">
+        android:orientation="horizontal"
+        android:paddingHorizontal="8dp">
 
         <TextView
             android:id="@+id/navInicio"
@@ -30,7 +31,7 @@
             android:textStyle="bold" />
 
         <TextView
-            android:id="@+id/navEmergencia"
+            android:id="@+id/navServicios"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
@@ -38,34 +39,7 @@
             android:focusable="true"
             android:gravity="center"
             android:paddingVertical="8dp"
-            android:text="@string/nav_emergency"
-            android:textColor="@color/emergency_red"
-            android:textSize="11sp"
-            android:textStyle="bold" />
-
-        <TextView
-            android:id="@+id/navChat"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:clickable="true"
-            android:focusable="true"
-            android:gravity="center"
-            android:paddingVertical="8dp"
-            android:text="@string/nav_chat"
-            android:textColor="@color/text_secondary"
-            android:textSize="11sp" />
-
-        <TextView
-            android:id="@+id/navChatbot"
-            android:layout_width="0dp"
-            android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:clickable="true"
-            android:focusable="true"
-            android:gravity="center"
-            android:paddingVertical="8dp"
-            android:text="@string/nav_chatbot"
+            android:text="@string/services_search_title"
             android:textColor="@color/text_secondary"
             android:textSize="11sp" />
 

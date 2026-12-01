@@ -22,6 +22,9 @@ class ServicesSearchActivity : AppCompatActivity() {
         binding = ActivityServicesSearchBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
+        // Setup Bottom Nav Navigation
+        UiNavigation.setupBottomNav(this, binding.root, UiNavigation.NavTab.SERVICES)
+
         val defaultServices = listOf(
             ServiceDto("1", "Centro de Orientación Psicológica", "Orientación Psicológica", "Atención telefónica y presencial 24/7 para mujeres en gestación y soporte familiar."),
             ServiceDto("2", "Unidad de Atención Médica Maternal", "Atención Médica", "Consultas ginecológicas y seguimiento de embarazo de alto y bajo riesgo."),
@@ -64,7 +67,7 @@ class ServicesSearchActivity : AppCompatActivity() {
                     }
                 }
             } catch (_: Exception) {
-                // TODO: conectar backend - Fallback
+                // Fallback
             }
         }
     }

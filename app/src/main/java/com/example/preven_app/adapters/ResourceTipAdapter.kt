@@ -4,6 +4,7 @@ import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import com.example.preven_app.databinding.ItemChatbotMessageBinding
+import com.example.preven_app.models.TipItem
 import com.example.preven_app.network.TipDto
 
 class ResourceTipAdapter(
@@ -29,6 +30,20 @@ class ResourceTipAdapter(
 
     fun updateData(newItems: List<TipDto>) {
         items = newItems
+        notifyDataSetChanged()
+    }
+
+    fun updateFromDjango(newItems: List<TipItem>) {
+        items = newItems.map {
+            TipDto(
+                id = it.id?.toString(),
+                titulo = it.titulo ?: "",
+                descripcion = it.contenido ?: "",
+                categoria = it.categoria ?: "",
+                fuenteEnlace = it.fuente ?: "",
+                autor = it.autor
+            )
+        }
         notifyDataSetChanged()
     }
 }

@@ -18,15 +18,7 @@ class ChatbotActivity : AppCompatActivity() {
         setContentView(binding.root)
 
         // Setup Bottom Navigation
-        UiNavigation.setupBottomNav(
-            this,
-            binding.includeBottomNav.root.findViewById(com.example.preven_app.R.id.navInicio),
-            binding.includeBottomNav.root.findViewById(com.example.preven_app.R.id.navEmergencia),
-            binding.includeBottomNav.root.findViewById(com.example.preven_app.R.id.navChat),
-            binding.includeBottomNav.root.findViewById(com.example.preven_app.R.id.navChatbot),
-            binding.includeBottomNav.root.findViewById(com.example.preven_app.R.id.navRecursos),
-            binding.includeBottomNav.root.findViewById(com.example.preven_app.R.id.navPerfil)
-        )
+        UiNavigation.setupBottomNav(this, binding.includeBottomNav.root, UiNavigation.NavTab.CHATBOT)
 
         val defaultMessages = listOf(
             ChatbotMessage("Hola", "¡Hola! Bienvenido a Preven-app. Soy tu asistente médico virtual. ¿En qué puedo orientarte hoy?"),
